@@ -1,3 +1,5 @@
+import 'package:calculadora/routes/app_routes.dart';
+import 'package:calculadora/screens/calculator_screen.dart';
 import 'package:calculadora/screens/home_screen.dart';
 import 'package:calculadora/theme/theme.dart';
 import 'package:flutter/material.dart';
@@ -11,7 +13,8 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      home: HomeScreen(),
+      initialRoute: AppRoutes.initialRoute,
+      routes: AppRoutes.getAppRoutes(),
       theme: AppTheme.lightTheme,
     );
   }
