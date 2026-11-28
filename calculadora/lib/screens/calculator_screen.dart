@@ -6,7 +6,21 @@ import 'package:google_fonts/google_fonts.dart';
 
 class CalculatorScreen extends StatefulWidget{
   
-  const CalculatorScreen({Key? key}) : super(key: key);
+  final ButtonStyle operatorStyle;
+  final ButtonStyle equalStyle;
+  final Color displayColor;
+  final TextStyle resultStyle;
+  final TextStyle previousStyle;
+  final String title;
+
+  const CalculatorScreen({Key? key,
+    required this.operatorStyle,
+    required this.equalStyle,
+    required this.displayColor,
+    required this.resultStyle,
+    required this.previousStyle,
+    required this.title
+  }) : super(key: key);
 
   @override
   State<CalculatorScreen> createState() => _CalculatorScreenState();
@@ -21,7 +35,7 @@ class _CalculatorScreenState extends State<CalculatorScreen> {
     Widget build(BuildContext context){
       return Scaffold(
         appBar: AppBar(
-          title: Text('Calculadora Gondoriana')
+          title: Text(widget.title)
         ),
         body:
             Column(
@@ -30,13 +44,13 @@ class _CalculatorScreenState extends State<CalculatorScreen> {
                   child: Container(
                     alignment: Alignment.bottomRight,
                     padding: EdgeInsets.all(20),
-                    color: Color(0xFFEDEBE6),
+                    color: Color(widget.displayColor),
                     child: Column(
                       mainAxisAlignment: MainAxisAlignment.end,
                       crossAxisAlignment: CrossAxisAlignment.end,
                       children: [
-                        Text(logic.previous, style: GoogleFonts.cinzel(color: Color(0xFF7A7F87), fontSize: 24)),
-                        Text(logic.result, style: GoogleFonts.cinzel(color: Color(0xFF1A1E24), fontSize: 50))
+                        Text(logic.previous, style: widget.previousStyle),
+                        Text(logic.result, style: widget.resultStyle)
                       ]
                     )
                   )

@@ -9,8 +9,9 @@ class AppTheme {
   static const Color black = Color(0xFF0F1115);
   static const Color silver = Color(0xFFC0C4CC);
   static const Color blue = Color(0xFF1F2A44);
-  
-  
+  gondorPreviousStyle = GoogleFonts.cinzel(color: Color(0xFF7A7F87), fontSize: 24);
+  gondorResultStyle = GoogleFonts.cinzel(color: Color(0xFF1A1E24), fontSize: 50);
+  gondorDisplayColor = Color(0xFFEDEBE6);
 
 
   static final ThemeData lightTheme = ThemeData.light().copyWith(
