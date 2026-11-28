@@ -1,8 +1,7 @@
+import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:calculadora/theme/theme.dart';
 import 'package:calculadora/models/app_logic.dart';
-import 'package:google_fonts/google_fonts.dart';
-
 
 class CalculatorScreen extends StatefulWidget{
   
@@ -156,11 +155,11 @@ class _CalculatorScreenState extends State<CalculatorScreen> {
                       child: Padding(
                         padding: EdgeInsets.all(4),
                         child: ElevatedButton(
-                          child: Text("/"),
-                          style: AppTheme.operatorStyle,
+                          child: Icon(CupertinoIcons.divide),
+                          style: widget.operatorStyle,
                           onPressed: (){
                             setState(() {
-                              logic.addOperator("/");
+                              logic.addOperator('/');
                             });
                           }
                         )
@@ -213,8 +212,8 @@ class _CalculatorScreenState extends State<CalculatorScreen> {
                       child: Padding(
                         padding: EdgeInsets.all(4),
                         child: ElevatedButton(
-                          child: Text("+"),
-                          style: AppTheme.operatorStyle,
+                          child: Icon(Icons.add),
+                          style: widget.operatorStyle,
                           onPressed: (){
                             setState(() {
                               logic.addOperator("+");
@@ -270,8 +269,8 @@ class _CalculatorScreenState extends State<CalculatorScreen> {
                       child: Padding(
                         padding: EdgeInsets.all(4),
                         child: ElevatedButton(
-                          child: Text("-"),
-                          style: AppTheme.operatorStyle,
+                          child: Icon(Icons.remove),
+                          style: widget.operatorStyle,
                           onPressed: (){
                             setState(() {
                               logic.addOperator("-");
@@ -327,8 +326,8 @@ class _CalculatorScreenState extends State<CalculatorScreen> {
                       child: Padding(
                         padding: EdgeInsets.all(4),
                         child: ElevatedButton(
-                          child: Text("x"),
-                          style: AppTheme.operatorStyle, 
+                          child: Icon(Icons.close),
+                          style: widget.operatorStyle, 
                           onPressed: (){
                             setState(() {
                               logic.addOperator("*");
@@ -384,8 +383,8 @@ class _CalculatorScreenState extends State<CalculatorScreen> {
                     child: Padding(
                       padding: EdgeInsets.all(4),
                       child: ElevatedButton(
-                          child: Text("="),
-                          style: AppTheme.equalStyle,
+                          child: Icon(Icons.drag_handle),
+                          style: widget.equalStyle,
                           onPressed: (){
                             setState(() {
                               logic.calculate();
