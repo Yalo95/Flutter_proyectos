@@ -14,17 +14,17 @@ class AppTheme {
   static final TextStyle gondorResultStyle = GoogleFonts.cinzel(color: Color(0xFF1A1E24), fontSize: 50);
   static const gondorDisplayColor = Color(0xFFEDEBE6);
 //***ELVES***
-  static final TextStyle gondorPreviousStyle = GoogleFonts.cinzel(color: Color(0xFF7A7F87), fontSize: 24);
-  static final TextStyle gondorResultStyle = GoogleFonts.cinzel(color: Color(0xFF1A1E24), fontSize: 50);
-  static const gondorDisplayColor = Color(0xFFEDEBE6);
+  static final TextStyle elvesPreviousStyle = GoogleFonts.marcellus(color: Color(0xFF7D9A84), fontSize: 24);
+  static final TextStyle elvesResultStyle = GoogleFonts.marcellus(color: Color(0xFF24362B), fontSize: 50);
+  static const elvesDisplayColor = Color(0xFFF7F3E8);
 //***MORDOR***
-  static final TextStyle gondorPreviousStyle = GoogleFonts.cinzel(color: Color(0xFF7A7F87), fontSize: 24);
-  static final TextStyle gondorResultStyle = GoogleFonts.cinzel(color: Color(0xFF1A1E24), fontSize: 50);
-  static const gondorDisplayColor = Color(0xFFEDEBE6);
+  static final TextStyle mordorPreviousStyle = GoogleFonts.metalMania(color: Color(0xFF8A7F76), fontSize: 24);
+  static final TextStyle mordorResultStyle = GoogleFonts.metalMania(color: Color(0xFFF2E6D8), fontSize: 50);
+  static const mordorDisplayColor = Color(0xFF1E1A18);
 //***DWARVES***
-  static final TextStyle gondorPreviousStyle = GoogleFonts.cinzel(color: Color(0xFF7A7F87), fontSize: 24);
-  static final TextStyle gondorResultStyle = GoogleFonts.cinzel(color: Color(0xFF1A1E24), fontSize: 50);
-  static const gondorDisplayColor = Color(0xFFEDEBE6);
+  static final TextStyle dwarvesPreviousStyle = GoogleFonts.metamorphous(color: Color(0xFF6E5B45), fontSize: 24);
+  static final TextStyle dwarvesResultStyle = GoogleFonts.metamorphous(color: Color(0xFF2B2118), fontSize: 50);
+  static const dwarvesDisplayColor = Color(0xFFD9CBB0);
 
 
   //***GONDOR STYLE***
@@ -73,7 +73,7 @@ class AppTheme {
           backgroundColor: Color(0xFF3E5A47),
           foregroundColor: Color(0xFFFFF8E1),
           minimumSize: Size(8, 82),
-          textStyle: GoogleFonts.cinzel(fontSize: 36)
+          textStyle: GoogleFonts.marcellus(fontSize: 36)
       )
     )
   );
@@ -87,59 +87,59 @@ class AppTheme {
 
     //***MORDOR STYLE***
   static final ThemeData mordorTheme = ThemeData.light().copyWith(
-      scaffoldBackgroundColor: Color(0xFF0F1115),
+      scaffoldBackgroundColor: Color(0xFF0D0B0A),
       appBarTheme: AppBarTheme(
       //Color primario
-        backgroundColor: gondorBlack,
-        foregroundColor: Color(0xFFF2F2F2),
-        titleTextStyle: GoogleFonts.metalMania(color: Color(0xFFF2F2F2), fontSize: 32) 
+        backgroundColor: Color(0xFF0D0B0A),
+        foregroundColor: Color(0xFFF2E6D8),
+        titleTextStyle: GoogleFonts.metalMania(color: Color(0xFFF2E6D8), fontSize: 32) 
       ),
       elevatedButtonTheme: ElevatedButtonThemeData(
         style: ElevatedButton.styleFrom(
           shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(2)),
-          side: BorderSide(color:gondorSilver, width: 1),
+          side: BorderSide(color:Color(0xFF8B1E0F), width: 1),
           iconSize: 32,
-          backgroundColor: backgroundGondor,
-          foregroundColor: fontColorGondor,
+          backgroundColor: Color(0xFF3A3632),
+          foregroundColor: Color(0xFFF2E6D8),
           minimumSize: Size(8, 82),
-          textStyle: GoogleFonts.cinzel(fontSize: 36)
+          textStyle: GoogleFonts.metalMania(fontSize: 36)
       )
     )
   );
   static final ButtonStyle mordorOperatorStyle = ElevatedButton.styleFrom(
-    backgroundColor: gondorBlue
+    backgroundColor: Color(0xFF8B1E0F)
     );
   static final ButtonStyle mordorEqualStyle = ElevatedButton.styleFrom(
-    backgroundColor: gondorSilver,
-    foregroundColor: gondorBlack
+    backgroundColor: Color(0xFFE25822),
+    foregroundColor: Color(0xFF0D0B0A)
   );
 
     //***DWARVES STYLE***
   static final ThemeData dwarvesTheme = ThemeData.light().copyWith(
-      scaffoldBackgroundColor: Color(0xFF0F1115),
+      scaffoldBackgroundColor: Color(0xFF1E1B18),
       appBarTheme: AppBarTheme(
       //Color primario
-        backgroundColor: gondorBlack,
-        foregroundColor: Color(0xFFF2F2F2),
-        titleTextStyle: GoogleFonts.metamorphous(color: Color(0xFFF2F2F2), fontSize: 32) 
+        backgroundColor: Color(0xFF1E1B18),
+        foregroundColor: Color(0xFFF0E2C4),
+        titleTextStyle: GoogleFonts.metamorphous(color: Color(0xFFF0E2C4), fontSize: 32) 
       ),
       elevatedButtonTheme: ElevatedButtonThemeData(
         style: ElevatedButton.styleFrom(
           shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(4)),
-          side: BorderSide(color:gondorSilver, width: 1),
+          side: BorderSide(color:Color(0xFFB8860B), width: 1),
           iconSize: 32,
-          backgroundColor: backgroundGondor,
-          foregroundColor: fontColorGondor,
+          backgroundColor: Color(0xFF4A4540),
+          foregroundColor: Color(0xFFF0E2C4),
           minimumSize: Size(8, 82),
-          textStyle: GoogleFonts.cinzel(fontSize: 36)
+          textStyle: GoogleFonts.metamorphous(fontSize: 36)
       )
     )
   );
   static final ButtonStyle dwarvesOperatorStyle = ElevatedButton.styleFrom(
-    backgroundColor: gondorBlue
+    backgroundColor: Color(0xFF8C6239)
     );
   static final ButtonStyle dwarvesEqualStyle = ElevatedButton.styleFrom(
-    backgroundColor: gondorSilver,
-    foregroundColor: gondorBlack
+    backgroundColor: Color(0xFFB8860B),
+    foregroundColor: Color(0xFF1E1B18)
   );
 }
