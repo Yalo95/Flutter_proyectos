@@ -28,7 +28,7 @@ class AppTheme {
 
 
   //***GONDOR STYLE***
-  static final ThemeData gondorTheme = ThemeData.light().copyWith(
+  static final ThemeData gondorTheme = ThemeData.dark().copyWith(
       scaffoldBackgroundColor: Color(0xFF0F1115),
       appBarTheme: AppBarTheme(
       //Color primario
@@ -57,7 +57,7 @@ class AppTheme {
   );
 
     //***ELVES STYLE***
-  static final ThemeData elvesTheme = ThemeData.light().copyWith(
+  static final ThemeData elvesTheme = ThemeData.dark().copyWith(
       scaffoldBackgroundColor: Color(0xFF16231B),
       appBarTheme: AppBarTheme(
       //Color primario
@@ -86,7 +86,7 @@ class AppTheme {
   );
 
     //***MORDOR STYLE***
-  static final ThemeData mordorTheme = ThemeData.light().copyWith(
+  static final ThemeData mordorTheme = ThemeData.dark().copyWith(
       scaffoldBackgroundColor: Color(0xFF0D0B0A),
       appBarTheme: AppBarTheme(
       //Color primario
@@ -115,7 +115,7 @@ class AppTheme {
   );
 
     //***DWARVES STYLE***
-  static final ThemeData dwarvesTheme = ThemeData.light().copyWith(
+  static final ThemeData dwarvesTheme = ThemeData.dark().copyWith(
       scaffoldBackgroundColor: Color(0xFF1E1B18),
       appBarTheme: AppBarTheme(
       //Color primario

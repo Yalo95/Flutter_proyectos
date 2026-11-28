@@ -5,20 +5,21 @@ import 'package:calculadora/models/app_logic.dart';
 
 class CalculatorScreen extends StatefulWidget{
   
+  final String title;
   final ButtonStyle operatorStyle;
   final ButtonStyle equalStyle;
   final Color displayColor;
   final TextStyle resultStyle;
   final TextStyle previousStyle;
-  final String title;
+  
 
   const CalculatorScreen({Key? key,
+    required this.title,
     required this.operatorStyle,
     required this.equalStyle,
     required this.displayColor,
     required this.resultStyle,
     required this.previousStyle,
-    required this.title
   }) : super(key: key);
 
   @override
@@ -43,7 +44,7 @@ class _CalculatorScreenState extends State<CalculatorScreen> {
                   child: Container(
                     alignment: Alignment.bottomRight,
                     padding: EdgeInsets.all(20),
-                    color: Color(widget.displayColor),
+                    color: widget.displayColor,
                     child: Column(
                       mainAxisAlignment: MainAxisAlignment.end,
                       crossAxisAlignment: CrossAxisAlignment.end,
