@@ -26,9 +26,24 @@ class AppTheme {
   static final TextStyle dwarvesResultStyle = GoogleFonts.metamorphous(color: Color(0xFF2B2118), fontSize: 50);
   static const dwarvesDisplayColor = Color(0xFFD9CBB0);
 
-
+//***MENU STYLE***
+  static final ThemeData menuTheme = ThemeData.dark().copyWith(
+      scaffoldBackgroundColor: Color(0xFF3E2723),
+      appBarTheme: AppBarTheme(
+      //Color primario
+        backgroundColor: Color(0xFF2B1B17),
+        foregroundColor: Color(0xFFF5E6C8),
+        titleTextStyle: GoogleFonts.cinzel(color: Color(0xFFF5E6C8), fontSize: 32) 
+      ),
+      listTileTheme: ListTileThemeData(
+        textColor: Color(0xFFF5E6C8),
+        iconColor: Color(0xFFC9A227),
+        titleTextStyle: GoogleFonts.cinzel(color: Color(0xFFF5E6C8), fontSize: 24)
+      ),
+      dividerColor: Color(0xFF6D4C41)
+  );
   //***GONDOR STYLE***
-  static final ThemeData gondorTheme = ThemeData.dark().copyWith(
+  static final ThemeData gondorTheme = ThemeData.light().copyWith(
       scaffoldBackgroundColor: Color(0xFF0F1115),
       appBarTheme: AppBarTheme(
       //Color primario
@@ -57,7 +72,7 @@ class AppTheme {
   );
 
     //***ELVES STYLE***
-  static final ThemeData elvesTheme = ThemeData.dark().copyWith(
+  static final ThemeData elvesTheme = ThemeData.light().copyWith(
       scaffoldBackgroundColor: Color(0xFF16231B),
       appBarTheme: AppBarTheme(
       //Color primario
@@ -86,7 +101,7 @@ class AppTheme {
   );
 
     //***MORDOR STYLE***
-  static final ThemeData mordorTheme = ThemeData.dark().copyWith(
+  static final ThemeData mordorTheme = ThemeData.light().copyWith(
       scaffoldBackgroundColor: Color(0xFF0D0B0A),
       appBarTheme: AppBarTheme(
       //Color primario
@@ -115,7 +130,7 @@ class AppTheme {
   );
 
     //***DWARVES STYLE***
-  static final ThemeData dwarvesTheme = ThemeData.dark().copyWith(
+  static final ThemeData dwarvesTheme = ThemeData.light().copyWith(
       scaffoldBackgroundColor: Color(0xFF1E1B18),
       appBarTheme: AppBarTheme(
       //Color primario
