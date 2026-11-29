@@ -11,16 +11,28 @@ class HomeScreen extends StatelessWidget {
       appBar: AppBar(
         title: Text('Calculadoras de la Tierra Media'),
       ),
-      body: ListView.separated(
-        itemBuilder: (context, index) => ListTile(
-          leading: Icon( AppRoutes.menuOptions[index].icon),
-          title: Text(AppRoutes.menuOptions[index].name),
-          onTap: () {
-            Navigator.pushNamed(context, AppRoutes.menuOptions[index].route);
-          },
-        ), 
-        separatorBuilder: (context, index) => Divider(), 
-        itemCount: AppRoutes.menuOptions.length
+      body: Column(
+        children: [
+          Image.asset('assets/images/map_middle_earth.jfif', width: double.infinity, fit: BoxFit.fitWidth),
+          Expanded(
+            child: Center(
+              child: SizedBox(
+                width: 320,
+                child: ListView.separated(
+                  itemBuilder: (context, index) => ListTile(
+                    leading: Icon( AppRoutes.menuOptions[index].icon),
+                    title: Text(AppRoutes.menuOptions[index].name),
+                    onTap: () {
+                      Navigator.pushNamed(context, AppRoutes.menuOptions[index].route);
+                    },
+                  ), 
+                  separatorBuilder: (context, index) => Divider(), 
+                  itemCount: AppRoutes.menuOptions.length
+                )
+              )
+            )
+          )
+        ] 
       )
     );
   }
