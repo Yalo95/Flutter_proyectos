@@ -13,7 +13,10 @@ class HomeScreen extends StatelessWidget {
       ),
       body: Column(
         children: [
-          Image.asset('assets/images/map_middle_earth.jfif', width: double.infinity, fit: BoxFit.fitWidth),
+          Expanded(
+            child: 
+              Image.asset('assets/images/map_middle_earth.jfif', fit: BoxFit.contain),
+          ),
           Expanded(
             child: Center(
               child: SizedBox(

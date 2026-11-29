@@ -33,7 +33,8 @@ class AppTheme {
       //Color primario
         backgroundColor: Color(0xFF2B1B17),
         foregroundColor: Color(0xFFF5E6C8),
-        titleTextStyle: GoogleFonts.cinzel(color: Color(0xFFF5E6C8), fontSize: 32) 
+        titleTextStyle: GoogleFonts.cinzel(color: Color(0xFFF5E6C8), fontSize: 32),
+        centerTitle: true 
       ),
       listTileTheme: ListTileThemeData(
         textColor: Color(0xFFF5E6C8),
