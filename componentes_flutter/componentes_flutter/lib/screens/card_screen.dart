@@ -22,11 +22,11 @@ class CardScreen extends StatelessWidget {
           SizedBox(height: 10,),
           CustomCardTipo2(nombre: 'Partido fútbol americano', imageUrl: 'https://i.blogs.es/4e59fb/maxpixel.freegreatpicture.com-american-nfl-professional-football-pro-bowl-622880/1366_2000.jpg'),
           SizedBox(height: 10,),
-          CustomCardTipo2(nombre: 'Jugada de partido', imageUrl: 'https://www.google.com/imgres?q=futbol%20americano%20.jpg'),
+          CustomCardTipo2(nombre: 'Jugada de partido', imageUrl: 'https://www.google.com/imgres?q=futbol%20americano%20.jpg'), //No pilla esta imagen
           SizedBox(height: 10,),
-          CustomCardTipo2(nombre: 'Campo fútbol americano', imageUrl: 'https://www.google.com/imgres?q=futbol%20americano%20.jpg'),
+          CustomCardTipo2(nombre: 'Campo fútbol americano', imageUrl: 'https://www.google.com/imgres?q=futbol%20americano%20.jpg'), //No pilla esta imagen
           SizedBox(height: 10,),
-          CustomCardTipo2(nombre: 'Balones de fútbol americano', imageUrl: 'https://www.google.com/imgres?q=futbol%20americano%20.jpg')
+          CustomCardTipo2(nombre: 'Balones de fútbol americano', imageUrl: 'https://www.google.com/imgres?q=futbol%20americano%20.jpg') //No pilla esta imagen
          ],
       ),
     );

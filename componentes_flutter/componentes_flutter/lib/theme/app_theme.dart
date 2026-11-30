@@ -17,6 +17,16 @@ class AppTheme {
             backgroundColor: Colors.green.withValues(alpha: 0.25),
             foregroundColor: Colors.white
           )
+        ),
+        floatingActionButtonTheme: FloatingActionButtonThemeData(
+          backgroundColor:primary,
+        ),
+        elevatedButtonTheme: ElevatedButtonThemeData(
+          style: ElevatedButton.styleFrom(
+            backgroundColor: primary,
+            shape: StadiumBorder() //Para darle forma al boton, de manera cuadrado.
+            
+          )
         )
       );
 }
