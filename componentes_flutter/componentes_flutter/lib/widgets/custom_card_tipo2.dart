@@ -3,8 +3,17 @@ import 'dart:convert';
 import 'package:flutter/material.dart';
 
 class CustomCardTipo2 extends StatelessWidget {
+  
+  final String imageUrl;
+  final String nombre;
 
-  const CustomCardTipo2({super.key});
+  const CustomCardTipo2({
+    required this.imageUrl,
+    required this.nombre,
+
+    super.key
+    
+    });
   
   @override
   Widget build(BuildContext context) {
@@ -27,7 +36,7 @@ class CustomCardTipo2 extends StatelessWidget {
           Container(
             alignment: AlignmentDirectional.centerEnd,
             padding: EdgeInsets.only(top: 10, bottom: 10, right: 10),
-            child: Text('Balón de fútbol')
+            child: Text(nombre ?? 'Nombre no encontrado')
           )
           
         ],

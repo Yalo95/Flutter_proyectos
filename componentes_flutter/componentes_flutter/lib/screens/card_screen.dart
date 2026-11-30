@@ -17,7 +17,8 @@ class CardScreen extends StatelessWidget {
         padding: EdgeInsets.symmetric(horizontal: 20, vertical: 10),//Para ejercer separación entre los botones.
          children: [
           CustomCardTipo1(),
-          CustomCardTipo2(),
+          SizedBox(height: 10,),
+          CustomCardTipo2(nombre: 'Partido fútbol americano', imageUrl: 'https://i.blogs.es/4e59fb/maxpixel.freegreatpicture.com-american-nfl-professional-football-pro-bowl-622880/1366_2000.jpg'),
          ],
       ),
     );
